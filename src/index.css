@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-navy: #062B49;
+  --color-ocean: #0077B6;
+  --color-teal: #00A6A6;
+  --color-orange: #FF6B1A;
+  --color-orange-deep: #E85D04;
+  --color-sand: #FFF4E6;
+  --color-mist: #EAF7FA;
+  --color-slate: #29465B;
+  --color-grayblue: #6B7C8C;
+  --color-footer: #03243D;
+  --color-footer2: #064B6E;
+  --color-border: #D9E8ED;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Poppins', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', system-ui, sans-serif;
+  background: #ffffff;
+  color: #29465B;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #EAF7FA;
+}
+::-webkit-scrollbar-thumb {
+  background: #0077B6;
+  border-radius: 3px;
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.hero-overlay {
+  background: linear-gradient(135deg, rgba(6,43,73,0.82) 0%, rgba(0,119,182,0.45) 60%, rgba(0,166,166,0.2) 100%);
+}
+
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(6,43,73,0.15);
+}
+
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #FF6B1A;
+  transition: width 0.3s ease;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 28px;
+  right: 24px;
+  z-index: 999;
+  animation: pulse-wa 2.5s infinite;
+}
+
+@keyframes pulse-wa {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.5); }
+  50% { box-shadow: 0 0 0 12px rgba(37,211,102,0); }
+}
+
+.hero-badge {
+  backdrop-filter: blur(8px);
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.package-popular {
+  position: relative;
+}
+.package-popular::before {
+  content: 'POPULAR';
+  position: absolute;
+  top: -1px;
+  right: 20px;
+  background: #FF6B1A;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 0 0 6px 6px;
+  letter-spacing: 0.08em;
+}
+
+.gallery-img {
+  transition: transform 0.4s ease;
+  overflow: hidden;
+}
+.gallery-img:hover img {
+  transform: scale(1.08);
+}
+
+.testimonial-card {
+  position: relative;
+}
+.testimonial-card::before {
+  content: '"';
+  position: absolute;
+  top: -8px;
+  left: 20px;
+  font-size: 80px;
+  font-family: 'Playfair Display', serif;
+  color: #EAF7FA;
+  line-height: 1;
+  z-index: 0;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.4rem;
+  }
+}

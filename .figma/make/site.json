@@ -1,0 +1,10 @@
+{
+  "description": "Delivers a visually appealing, fully responsive website that ensures seamless user experience across all devices, ideal for businesses seeking modern online presence.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
