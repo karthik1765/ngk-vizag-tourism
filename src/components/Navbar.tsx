@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router'
+import ngkLogo from '../assets/ngk-logo.jpg'
 
 function IconPhone() {
   return (
@@ -46,7 +47,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none' }}>
           <img
-            src="/ngk-logo.jpg"
+            src={ngkLogo}
             alt="NGK Infra Real Estate Logo"
             style={{ height: 48, width: 'auto', objectFit: 'contain', flexShrink: 0, borderRadius: 6 }}
           />

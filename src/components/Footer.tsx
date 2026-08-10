@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import { CONTACT } from '../data'
+import ngkLogo from '../assets/ngk-logo.jpg'
 
 const NAV = ['Home', 'Destinations', 'Experiences', 'Packages', 'Gallery', 'Plan My Trip']
 const PLACES = ['Rushikonda Beach', 'Araku Valley', 'Borra Caves', 'Katika Waterfalls', 'Araku Train Journey']
@@ -20,11 +21,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 16, textDecoration: 'none' }}>
-              <img
-                src="/ngk-logo.jpg"
-                alt="NGK Infra Real Estate Logo"
-                style={{ height: 52, width: 'auto', objectFit: 'contain', flexShrink: 0, borderRadius: 8, background: 'white', padding: 2 }}
-              />
+              <img src={ngkLogo} alt="NGK Infra Real Estate Logo" style={{ height: 52, width: 'auto', objectFit: 'contain', flexShrink: 0, borderRadius: 8, background: 'white', padding: 2 }} />
               <div>
                 <div style={{ fontFamily: "'Playfair Display',serif", fontWeight: 700, fontSize: 17, color: 'white' }}>NGK Vizag Tourism</div>
                 <div style={{ fontSize: 10, color: '#D9E8ED', letterSpacing: '0.12em', textTransform: 'uppercase' }}>Visakhapatnam</div>
