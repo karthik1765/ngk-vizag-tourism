@@ -49,12 +49,8 @@ export default function Navbar() {
           <img
             src={ngkLogo}
             alt="NGK Infra Real Estate Logo"
-            style={{ height: 48, width: 'auto', objectFit: 'contain', flexShrink: 0, borderRadius: 6 }}
+            style={{ height: 56, width: 'auto', objectFit: 'contain', flexShrink: 0, borderRadius: 8 }}
           />
-          <div>
-            <div style={{ fontFamily: "'Playfair Display',serif", fontWeight: 700, fontSize: 17, color: '#062B49', lineHeight: 1.1 }}>NGK Vizag</div>
-            <div style={{ fontSize: 9, color: '#6B7C8C', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 600 }}>Tourism</div>
-          </div>
         </Link>
 
         {/* Desktop Nav */}

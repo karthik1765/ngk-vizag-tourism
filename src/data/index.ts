@@ -1,7 +1,7 @@
 export const CONTACT = {
   phone: '+91 93986 91219',
   phoneRaw: '+919398691219',
-  whatsapp: '+919398691219',
+  whatsapp: '919398691219',
   email: 'ngkinfra99@gmail.com',
   address: 'Shreedhara Rao Yandrapu, Visakhapatnam,\nAndhra Pradesh, India.',
 }
